@@ -1,0 +1,6 @@
+{
+  "name": "STUDY OS 2027",
+  "description": "Offline-first personal academic management system for CBSE Class 10 with timestamp-based Pomodoro timer, syllabus tracking, local IndexedDB records, analytics, daily planner, and optional AI study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
